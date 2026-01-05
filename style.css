@@ -1,0 +1,197 @@
+/*  */
+/* * { */
+    /* margin: 0; */
+    /* padding: 0; */
+    /* box-sizing: border-box; */
+/* } */
+/*  */
+/* body { */
+    /* font-family: sans-serif; */
+    /* letter-spacing: 1.5px; */
+    /* display: flex; */
+    /* justify-content: center; */
+    /* align-items: center; */
+    /* color: white; */
+    /* background-color: #f2e7e7; */
+/* } */
+/*  */
+/* form { */
+    /* margin: 20px auto; */
+    /* border: 2px solid black; */
+    /* border-radius: 30px; */
+    /* width: 500px; */
+    /* display: flex; */
+    /* flex-direction: column; */
+    /* align-items: center; */
+    /* box-shadow: 0px 2px 8px black; */
+    /* background: linear-gradient(to left, rgb(16, 167, 232), rgb(6, 142, 173)); */
+/* } */
+/*  */
+/* #sunny { */
+    /* width: 200px; */
+    /* height: 200px; */
+/* } */
+/*  */
+/* .head { */
+    /* margin: 20px; */
+/* } */
+/*  */
+/* .weather { */
+    /* font-size: 60px; */
+/* } */
+/*  */
+/* .search-bar { */
+    /* width: 500px; */
+    /* display: flex; */
+    /* justify-content: center; */
+    /* align-items: center; */
+    /* margin: auto auto 20px auto; */
+/* } */
+/*  */
+/* .search-bar input { */
+    /* border-radius: 40px; */
+    /* background-color: rgb(233, 226, 226); */
+    /* height: 50px; */
+    /* width: 350px; */
+    /* padding: 20px; */
+    /* font-size: 20px; */
+    /* position: relative; */
+/* } */
+/*  */
+/* .weatherInfo { */
+    /* height: 300px; */
+    /* width: 500px; */
+    /* display: flex; */
+    /* justify-content: center; */
+    /* align-items: center; */
+    /* flex-direction: column; */
+    /* gap: 5px; */
+/* } */
+/*  */
+/* #search { */
+    /* height: 25px; */
+    /* width: 25px; */
+    /* position: relative; */
+    /* right: 40px; */
+    /* font-weight: bolder; */
+/* } */
+/*  */
+/* #search:hover { */
+    /* cursor: pointer; */
+/* } */
+/*  */
+/* #humidity, #wind { */
+    /* height: 120px; */
+    /* width: 120px; */
+/* } */
+/*  */
+/* .humidity, .wind { */
+    /* text-align: center; */
+/* } */
+/*  */
+/* .cols { */
+    /* margin: 20px; */
+    /* display: flex; */
+    /* justify-content: space-around; */
+    /* width: 500px; */
+/* } */
+/*  */
+/* section { */
+    /* margin: auto auto 20px auto; */
+/* } */
+/*  */
+/* .warning::placeholder { */
+    /* color: red; */
+    /* font-style: italic; */
+/* } */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f2e7e7;
+}
+
+form {
+  border: 2px solid black;
+  border-radius: 30px;
+  width: 500px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0px 2px 8px black;
+  background: linear-gradient(to left, rgb(16, 167, 232), rgb(6, 142, 173));
+  color: white;
+  padding-bottom: 20px;
+}
+
+#sunny {
+  width: 200px;
+  height: 200px;
+}
+
+.weather {
+  font-size: 60px;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  margin: 20px;
+}
+
+.search-bar input {
+  border-radius: 40px;
+  background-color: rgb(233, 226, 226);
+  height: 50px;
+  width: 350px;
+  padding: 20px;
+  font-size: 18px;
+}
+
+.search-bar img {
+  height: 25px;
+  width: 25px;
+  margin-left: -35px;
+  cursor: pointer;
+}
+
+.weatherInfo {
+  text-align: center;
+}
+
+.cols {
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.humidity, .wind {
+  text-align: center;
+}
+
+.warning::placeholder {
+  color: red;
+  font-style: italic;
+}
+
+
+#humidity {
+    height: 120px;
+    width: 120px;
+}
+
+/* `https://api.openweathermap.org/data/2.5/weather?q=${cityy}&appid=${key}&units=metric` */
+
+
+
+/* 790d9b8332a2cd5619655386fdaa86fa */
